@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "name": "Chair",
+    "category": "Furniture",
+    "price": 500,
+    "color": "Brown",
+    "material": "Wood",
+    "description": "Comfortable chair",
+    "image": "chair.jpg"
+  }
+]
